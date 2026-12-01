@@ -13,6 +13,7 @@ Full-stack Employee Management System built with **Java / Spring Boot** (`ems-ba
 ```bash
 cd ems-backend
 mvn spring-boot:run
+```
 ### 2. Frontend (`ems-frontend`)
 ```bash
 cd ems-frontend
